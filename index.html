@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Intermediate Code Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Intermediate Code Generator</h1>
+
+    <input
+        type="text"
+        id="expression"
+        placeholder="Enter Expression"
+        value="y = p + q + r">
+
+    <div class="buttons">
+        <button onclick="buildTree()">
+            Build Annotated Tree
+        </button>
+
+        <button onclick="generateICG()">
+            Generate TAC
+        </button>
+    </div>
+
+    <h2>Status</h2>
+    <p id="status">Awaiting Input...</p>
+
+    <h2>Annotated Parse Tree</h2>
+    <div id="tree"></div>
+
+    <h2>Three Address Code</h2>
+    <pre id="tac"></pre>
+
+    <h2>Quadruple Table</h2>
+
+    <table id="quadTable">
+        <thead>
+            <tr>
+                <th>OP</th>
+                <th>ARG1</th>
+                <th>ARG2</th>
+                <th>RESULT</th>
+            </tr>
+        </thead>
+        <tbody></tbody>
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
